@@ -32,7 +32,7 @@
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.13",
     "autoprefixer": "^10.4.21",
-    "eslint": "^8.57.0",
+    "eslint": "9.39.5",
     "eslint-config-next": "^15.5.28",
     "postcss": "^8.5.23",
     "tailwindcss": "^4.1.13"
@@ -46,12 +46,12 @@
     "js-yaml": "^4.3.2",
     "brace-expansion": "^5.0.9",
     "sharp": "^0.35.4",
-    "ws": "^8.20.1",
+    "ws": "8.23.0",
     "browserslist": "^4.28.9",
     "fflate": "^0.8.3",
     "source-map-js": "^1.2.2",
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "11.0.7"
+      "minimatch": "11.0.10"
     }
   }
 }
